@@ -4,7 +4,7 @@ from openpyxl import Workbook
 from openpyxl.utils.dataframe import dataframe_to_rows
 from io import BytesIO
 
-st.title("WeChat Investor Database - v0.2")
+st.title("WeChat Automate Tool")
 
 # File uploaders
 uid_file = st.file_uploader("上传 UID 对应文件 (UID map.xlsx)", type=["xlsx"])
@@ -153,3 +153,4 @@ with tab2:
         st.info("请上传 Citco 原始数据文件。")
     elif not uid_map:
         st.info("请上传 UID 对应文件。")
+
